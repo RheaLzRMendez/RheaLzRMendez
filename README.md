@@ -94,11 +94,18 @@ I bridge **clean code** and **thoughtful visual design** to build digital experi
 
 ---
 
-### 💌 6. My Contact!
+### 💌 6. Let’s Connect!
 
 I’m always happy to chat about web design, UI/UX projects, or creative collaborations!
 
-<p align="center">
+- **Direct Gmail:** [eyamendez18june@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=eyamendez18june@gmail.com&su=Hello%20Rhealiza!)
+- **LinkedIn:** [rhealiza-rose-t-mendez-57a2b939b](https://linkedin.com/in/rhealiza-rose-t-mendez-57a2b939b)
+- **Phone / Mobile:** `0908 692 7320` • `0976 134 2999`
+- **Facebook:** [Facebook Profile](https://www.facebook.com/share/155tw3RfK64/?mibextid=wwXIfr)
+- **Instagram (`@butterflyyoruchi`):** [Instagram Profile](https://www.instagram.com/butterflyyoruchi?jplx=MTY3M2puZGZtc2s2bA%3D%3D&utm_source=qr)
+- **Instagram (`@zazeyaszx`):** [Instagram Profile](https://www.instagram.com/zazeyaszx?lqvp=ZW15YWQyOHJqemdn&utm_source=qr)
+
+  <p align="center">
   <a href="https://linkedin.com/in/rhealiza-rose-t-mendez-57a2b939b">
     <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
@@ -119,9 +126,3 @@ I’m always happy to chat about web design, UI/UX projects, or creative collabo
     <img src="https://img.shields.io/badge/Instagram_%40zazeyaszx-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @zazeyaszx" />
   </a>
 </p>
-
-- **Direct Gmail:** [eyamendez18june@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=eyamendez18june@gmail.com&su=Hello%20Rhealiza!)
-- **LinkedIn:** [rhealiza-rose-t-mendez-57a2b939b](https://linkedin.com/in/rhealiza-rose-t-mendez-57a2b939b)
-- **Phone / Mobile:** `0908 692 7320` • `0976 134 2999`
-- **Facebook:** [Facebook Profile](https://www.facebook.com/share/155tw3RfK64/?mibextid=wwXIfr)
-- **Instagram
