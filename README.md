@@ -94,11 +94,19 @@ I bridge **clean code** and **thoughtful visual design** to build digital experi
 
 ---
 
-### 📬 6. Contact
+### 💌 6. My Contact!
 
-Feel free to reach out for collaborations, UI/UX or web projects, or creative opportunities:
+I’m always happy to chat about web design, UI/UX projects, or creative collaborations!
 
 <p align="center">
+  <a href="https://linkedin.com/in/rhealiza-rose-t-mendez-57a2b939b">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=eyamendez18june@gmail.com&su=Hello%20Rhealiza!">
+    <img src="https://img.shields.io/badge/Send_a_Gmail_Message-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Send a Gmail Message" />
+  </a>
+  &nbsp;&nbsp;
   <a href="https://www.facebook.com/share/155tw3RfK64/?mibextid=wwXIfr">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
   </a>
@@ -111,3 +119,9 @@ Feel free to reach out for collaborations, UI/UX or web projects, or creative op
     <img src="https://img.shields.io/badge/Instagram_%40zazeyaszx-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @zazeyaszx" />
   </a>
 </p>
+
+- **Direct Gmail:** [eyamendez18june@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=eyamendez18june@gmail.com&su=Hello%20Rhealiza!)
+- **LinkedIn:** [rhealiza-rose-t-mendez-57a2b939b](https://linkedin.com/in/rhealiza-rose-t-mendez-57a2b939b)
+- **Phone / Mobile:** `0908 692 7320` • `0976 134 2999`
+- **Facebook:** [Facebook Profile](https://www.facebook.com/share/155tw3RfK64/?mibextid=wwXIfr)
+- **Instagram
