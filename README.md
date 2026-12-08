@@ -107,24 +107,24 @@ I’m always happy to chat about web design, UI/UX projects, or creative collabo
 - **Instagram (`@butterflyyoruchi`):** [Instagram Profile](https://www.instagram.com/butterflyyoruchi?jplx=MTY3M2puZGZtc2s2bA%3D%3D&utm_source=qr)
 - **Instagram (`@zazeyaszx`):** [Instagram Profile](https://www.instagram.com/zazeyaszx?lqvp=ZW15YWQyOHJqemdn&utm_source=qr)
 
-  <p align="center">
-  <a href="https://linkedin.com/in/rhealiza-rose-t-mendez-57a2b939b" title="LinkedIn Account">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="42" height="42" alt="LinkedIn" />
+<p align="center">
+  <a href="https://linkedin.com/in/rhealiza-rose-t-mendez-57a2b939b" title="Connect on LinkedIn">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="42" height="42" alt="Connect on LinkedIn" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=eyamendez18june@gmail.com&su=Hello%20Rhealiza!" title="Gmail">
-    <img src="https://skillicons.dev/icons?i=gmail" width="42" height="42" alt="Gmail" />
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=eyamendez18june@gmail.com&su=Hello%20Rhealiza!" title="Send a Gmail Message">
+    <img src="https://skillicons.dev/icons?i=gmail" width="42" height="42" alt="Send a Gmail Message" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://www.facebook.com/share/155tw3RfK64/?mibextid=wwXIfr" title="Facebook">
     <img src="https://cdn.simpleicons.org/facebook/1877F2" width="42" height="42" alt="Facebook" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.instagram.com/butterflyyoruchi?jplx=MTY3M2puZGZtc2s2bA%3D%3D&utm_source=qr" title="Instagram (@butterflyyoruchi)">
+  <a href="https://www.instagram.com/butterflyyoruchi?jplx=MTY3M2puZGZtc2s2bA%3D%3D&utm_source=qr" title="Instagram @butterflyyoruchi">
     <img src="https://skillicons.dev/icons?i=instagram" width="42" height="42" alt="Instagram @butterflyyoruchi" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.instagram.com/zazeyaszx?lqvp=ZW15YWQyOHJqemdn&utm_source=qr" title="Instagram (@zazeyaszx)">
+  <a href="https://www.instagram.com/zazeyaszx?lqvp=ZW15YWQyOHJqemdn&utm_source=qr" title="Instagram @zazeyaszx">
     <img src="https://skillicons.dev/icons?i=instagram" width="42" height="42" alt="Instagram @zazeyaszx" />
   </a>
 </p>
