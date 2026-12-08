@@ -3,6 +3,15 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F78CA0,100:F9748F&height=200&section=header&text=Rhealiza%20Rose%20T.%20Mendez&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BSIT%20Student%20%E2%80%A2%20Web%20%26%20UX%20Designer%20%E2%80%A2%20Visual%20Storyteller&descAlignY=58&descSize=16" alt="Header Banner" />
 </p>
 
+<!-- Animated Waving Girl & Girl Designing Stickers -->
+<p align="center">
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f64b_200d_2640_fe0f/512.gif" alt="Waving Girl" width="65" height="65" />
+  &nbsp;&nbsp;
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f469_200d_1f4bb/512.gif" alt="Girl Designing on Laptop" width="65" height="65" />
+  &nbsp;&nbsp;
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3a8/512.gif" alt="Design Palette" width="65" height="65" />
+</p>
+
 <!-- Animated Typing Subtitle -->
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -14,7 +23,7 @@
 
 ---
 
-### 🌸 A Little About Me
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f64b_200d_2640_fe0f/512.gif" width="28" height="28" /> A Little About Me
 
 Hi! I’m **Rhealiza**, a Bachelor of Science in Information Technology student who loves bringing together **clean code** and **thoughtful design**. Whether I’m structuring a database, wireframing in Figma, or editing a video frame by frame, I care about making things simple, engaging, and easy for people to use.
 
@@ -24,7 +33,7 @@ Hi! I’m **Rhealiza**, a Bachelor of Science in Information Technology student 
 
 ---
 
-### 🚀 Featured Work
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f469_200d_1f4bb/512.gif" width="28" height="28" /> Featured Work
 
 #### 🎨 [IntelliQuest — Interactive UI/UX Prototype](https://www.figma.com/proto/0ujRKBfBh3gWkdRZHPipig/IntelliQuest?node-id=0-1&t=PCrmhW8W17wiEqdn-1)
 - **Role:** UI/UX Designer
