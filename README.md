@@ -1,7 +1,3 @@
-<!-- Animated Wave Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F78CA0,100:F9748F&height=200&section=header&text=Rhealiza%20Rose%20T.%20Mendez&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BSIT%20Student%20%E2%80%A2%20Web%20%26%20UX%20Designer%20%E2%80%A2%20Visual%20Storyteller&descAlignY=58&descSize=16" alt="Header Banner" />
-</p>
 
 <!-- Animated Waving Girl & Girl Designing Stickers -->
 <p align="center">
