@@ -14,10 +14,10 @@
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3a8/512.gif" alt="Design Palette" width="65" height="65" />
 </p>
 
-<!-- Bold & Clean Calligraphy Animated Typing Subtitle (Transcity-Inspired Script) -->
+<!-- Matching Glowing Orange Calligraphy Animated Typing Subtitle -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Pacifico&weight=400&size=26&duration=3200&pause=1000&color=FF7B00&center=true&vCenter=true&width=720&height=65&lines=BSIT+Student+at+New+Era+University+%F0%9F%8E%93;Aspiring+Web+%26+UX+Designer+%F0%9F%8E%A8;Visual+Storyteller+%26+Video+Editor+%F0%9F%8E%AC;Turning+Ideas+into+Human-Centered+Designs+%F0%9F%92%BB" alt="Bold Calligraphy Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Great+Vibes&weight=400&size=36&duration=3200&pause=1000&color=FF8C00&center=true&vCenter=true&width=760&height=70&lines=BSIT+Student+at+New+Era+University+%F0%9F%8E%93;Aspiring+Web+%26+UX+Designer+%F0%9F%8E%A8;Visual+Storyteller+%26+Video+Editor+%F0%9F%8E%AC;Turning+Ideas+into+Human-Centered+Designs+%F0%9F%92%BB" alt="Matching Calligraphy Typing SVG" />
   </a>
 </p>
 
