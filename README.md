@@ -89,4 +89,25 @@ I bridge **clean code** and **thoughtful visual design** to build digital experi
 ### 🎬 5. Beyond the Screen
 
 - 🎥 **Film & Video Editing** — Crafting visual stories through pacing, rhythm, and mood
-- 🎨 **Graphic &
+- 🎨 **Graphic & Visual Design** — Creating clean layouts, compositions, and expressive aesthetics
+- ✨ **Human-Centered Creativity** — Combining technical structure with emotional resonance
+
+---
+
+### 📬 6. Contact
+
+Feel free to reach out for collaborations, UI/UX or web projects, or creative opportunities:
+
+<p align="center">
+  <a href="https://www.facebook.com/share/155tw3RfK64/?mibextid=wwXIfr">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.instagram.com/butterflyyoruchi?jplx=MTY3M2puZGZtc2s2bA%3D%3D&utm_source=qr">
+    <img src="https://img.shields.io/badge/Instagram_%40butterflyyoruchi-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @butterflyyoruchi" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.instagram.com/zazeyaszx?lqvp=ZW15YWQyOHJqemdn&utm_source=qr">
+    <img src="https://img.shields.io/badge/Instagram_%40zazeyaszx-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @zazeyaszx" />
+  </a>
+</p>
