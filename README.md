@@ -61,7 +61,7 @@ I bridge **clean code** and **thoughtful visual design** to build digital experi
 
 ---
 
-### 🛠️ 3. Tech Stack & Design Tools
+### 🛠️Tech Stack & Design Tools
 
 *Click any badge below to visit its official website or download page:*
 
@@ -73,7 +73,7 @@ I bridge **clean code** and **thoughtful visual design** to build digital experi
 
 ---
 
-### 🏆 4. Certifications & Badges
+### 🏆Certifications & Badges
 
 | Issuer | Credential | Verification |
 | :--- | :--- | :--- |
@@ -86,7 +86,7 @@ I bridge **clean code** and **thoughtful visual design** to build digital experi
 
 ---
 
-### 🎬 5. Beyond the Screen
+### 🎬Beyond the Screen
 
 - 🎥 **Film & Video Editing** — Crafting visual stories through pacing, rhythm, and mood
 - 🎨 **Graphic & Visual Design** — Creating clean layouts, compositions, and expressive aesthetics
@@ -94,13 +94,15 @@ I bridge **clean code** and **thoughtful visual design** to build digital experi
 
 ---
 
-### 💌 6. Let’s Connect!
+### 💌My Contact !
 
 I’m always happy to chat about web design, UI/UX projects, or creative collaborations!
 
 - **Direct Gmail:** [eyamendez18june@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=eyamendez18june@gmail.com&su=Hello%20Rhealiza!)
-- **LinkedIn:** [rhealiza-rose-t-mendez-57a2b939b](https://linkedin.com/in/rhealiza-rose-t-mendez-57a2b939b)
-- **Phone / Mobile:** `0908 692 7320` • `0976 134 2999`
+- **LinkedIn:** [Account](https://linkedin.com/in/rhealiza-rose-t-mendez-57a2b939b)
+- **Phone Number:** 
+`0908 692 7320` 
+`0976 134 2999`
 - **Facebook:** [Facebook Profile](https://www.facebook.com/share/155tw3RfK64/?mibextid=wwXIfr)
 - **Instagram (`@butterflyyoruchi`):** [Instagram Profile](https://www.instagram.com/butterflyyoruchi?jplx=MTY3M2puZGZtc2s2bA%3D%3D&utm_source=qr)
 - **Instagram (`@zazeyaszx`):** [Instagram Profile](https://www.instagram.com/zazeyaszx?lqvp=ZW15YWQyOHJqemdn&utm_source=qr)
