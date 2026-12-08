@@ -1,7 +1,7 @@
 <!-- Glowing Orange Calligraphy Animated "Portfolio" Header -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Great+Vibes&weight=400&size=60&duration=2500&pause=1000&color=FF8C00&center=true&vCenter=true&width=520&height=95&lines=Portfolio+%E2%9C%A8" alt="Portfolio Calligraphy Header" />
+    <img src="https://readme-typing-svg.demolab.com?font=Pacifico&weight=400&size=54&duration=2500&pause=1000&color=FF7B00&center=true&vCenter=true&width=520&height=95&lines=Portfolio+%E2%9C%A8" alt="Portfolio Calligraphy Header" />
   </a>
 </p>
 
@@ -14,10 +14,10 @@
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3a8/512.gif" alt="Design Palette" width="65" height="65" />
 </p>
 
-<!-- Matching Glowing Orange Calligraphy Animated Typing Subtitle -->
+<!-- Bold & Clean Calligraphy Animated Typing Subtitle -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Great+Vibes&weight=400&size=36&duration=3200&pause=1000&color=FF8C00&center=true&vCenter=true&width=760&height=70&lines=BSIT+Student+at+New+Era+University+%F0%9F%8E%93;Aspiring+Web+%26+UX+Designer+%F0%9F%8E%A8;Visual+Storyteller+%26+Video+Editor+%F0%9F%8E%AC;Turning+Ideas+into+Human-Centered+Designs+%F0%9F%92%BB" alt="Matching Calligraphy Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Pacifico&weight=400&size=26&duration=3200&pause=1000&color=FF7B00&center=true&vCenter=true&width=720&height=65&lines=BSIT+Student+at+New+Era+University+%F0%9F%8E%93;Aspiring+Web+%26+UX+Designer+%F0%9F%8E%A8;Visual+Storyteller+%26+Video+Editor+%F0%9F%8E%AC;Turning+Ideas+into+Human-Centered+Designs+%F0%9F%92%BB" alt="Bold Calligraphy Typing SVG" />
   </a>
 </p>
 
@@ -89,21 +89,4 @@ I bridge **clean code** and **thoughtful visual design** to build digital experi
 ### 🎬 5. Beyond the Screen
 
 - 🎥 **Film & Video Editing** — Crafting visual stories through pacing, rhythm, and mood
-- 🎨 **Graphic & Digital Design** — Bringing ideas to life through clean, modern layouts
-- 🖥️ **UI/UX Exploration** — Studying what makes everyday apps feel effortless
-- 📚 **Reading & Self-Development** — Continuously learning and leveling up
-
----
-
-### 💌 6. Let’s Connect!
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rhealiza-rose-t-mendez-57a2b939b)
-[![Gmail](https://img.shields.io/badge/Send_a_Gmail_Message-FF6B00?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=eyamendez18june@gmail.com&su=Hello%20Rhealiza!)
-
-- **Direct Gmail:** [eyamendez18june@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=eyamendez18june@gmail.com&su=Hello%20Rhealiza!)
-- **Phone / Mobile:** `0908 692 7320` • `0976 134 2999`
-
-<!-- Glowing Orange Animated Wave Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4500,50:FF8C00,100:FFD000&height=110&section=footer&animation=twinkling" alt="Glowing Orange Footer Wave" />
-</p>
+- 🎨 **Graphic &
