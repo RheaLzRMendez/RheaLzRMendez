@@ -1,7 +1,7 @@
-<!-- Glowing Orange Animated "Portfolio" Header -->
+<!-- Glowing Orange Calligraphy Animated "Portfolio" Header -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=38&duration=2500&pause=1000&color=FF6B00&center=true&vCenter=true&width=450&height=65&lines=Portfolio+%E2%9C%A8" alt="Portfolio Animated Header" />
+    <img src="https://readme-typing-svg.demolab.com?font=Great+Vibes&weight=400&size=58&duration=2500&pause=1000&color=FF8C00&center=true&vCenter=true&width=520&height=95&lines=Portfolio+%E2%9C%A8" alt="Portfolio Calligraphy Header" />
   </a>
 </p>
 
