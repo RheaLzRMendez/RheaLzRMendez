@@ -1,6 +1,14 @@
-# Hi there! I’m Rhealiza Rose T. Mendez 👋✨
+<!-- Animated Wave Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F78CA0,100:F9748F&height=200&section=header&text=Rhealiza%20Rose%20T.%20Mendez&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BSIT%20Student%20%E2%80%A2%20Web%20%26%20UX%20Designer%20%E2%80%A2%20Visual%20Storyteller&descAlignY=58&descSize=16" alt="Header Banner" />
+</p>
 
-**BSIT Student • Aspiring Web & UX Designer • Visual Storyteller**
+<!-- Animated Typing Subtitle -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=E85D75&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Rhealiza+%F0%9F%91%8B%E2%9C%A8;BSIT+Student+at+New+Era+University+%F0%9F%8E%93;Aspiring+Web+%26+UX+Designer+%F0%9F%8E%A8;Visual+Storyteller+%26+Video+Editor+%F0%9F%8E%AC;Turning+ideas+into+human-centered+designs+%F0%9F%92%BB" alt="Typing SVG" />
+  </a>
+</p>
 
 > *"I look at technology through both a developer’s logic and a filmmaker’s lens—turning ideas into digital experiences that feel intuitive, intentional, and human."*
 
@@ -68,3 +76,8 @@ I’m always happy to chat about web design, UI/UX projects, or creative collabo
 
 - **Direct Gmail:** [eyamendez18june@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=eyamendez18june@gmail.com&su=Hello%20Rhealiza!)
 - **Phone / Mobile:** `0908 692 7320` • `0976 134 2999`
+
+<!-- Animated Wave Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F78CA0,100:F9748F&height=100&section=footer" alt="Footer Wave" />
+</p>
