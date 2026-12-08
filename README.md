@@ -1,7 +1,7 @@
 <!-- Glowing Orange Calligraphy Animated "Portfolio" Header -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Great+Vibes&weight=400&size=58&duration=2500&pause=1000&color=FF8C00&center=true&vCenter=true&width=520&height=95&lines=Portfolio+%E2%9C%A8" alt="Portfolio Calligraphy Header" />
+    <img src="https://readme-typing-svg.demolab.com?font=Great+Vibes&weight=400&size=60&duration=2500&pause=1000&color=FF8C00&center=true&vCenter=true&width=520&height=95&lines=Portfolio+%E2%9C%A8" alt="Portfolio Calligraphy Header" />
   </a>
 </p>
 
@@ -14,10 +14,10 @@
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3a8/512.gif" alt="Design Palette" width="65" height="65" />
 </p>
 
-<!-- Glowing Orange Animated Typing Subtitle -->
+<!-- Glowing Orange Calligraphy Animated Typing Subtitle -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=FF7B00&center=true&vCenter=true&width=680&lines=BSIT+Student+at+New+Era+University+%F0%9F%8E%93;Aspiring+Web+%26+UX+Designer+%F0%9F%8E%A8;Visual+Storyteller+%26+Video+Editor+%F0%9F%8E%AC;Turning+ideas+into+human-centered+designs+%F0%9F%92%BB" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Great+Vibes&weight=400&size=32&duration=3200&pause=1000&color=FF7B00&center=true&vCenter=true&width=720&height=65&lines=BSIT+Student+at+New+Era+University+%F0%9F%8E%93;Aspiring+Web+%26+UX+Designer+%F0%9F%8E%A8;Visual+Storyteller+%26+Video+Editor+%F0%9F%8E%AC;Turning+Ideas+into+Human-Centered+Designs+%F0%9F%92%BB" alt="Calligraphy Typing SVG" />
   </a>
 </p>
 
@@ -34,13 +34,22 @@
 
 ### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f64b_200d_2640_fe0f/512.gif" width="26" height="26" /> 1. About Me
 
-Hi! I’m **Rhealiza Rose T. Mendez**, a Bachelor of Science in Information Technology student who loves bringing together **clean code** and **thoughtful design**. Whether I’m structuring a database, wireframing in Figma, or editing a video frame by frame, I focus on making things simple, engaging, and easy for people to use.
+**Rhealiza Rose T. Mendez** — *BSIT Student • Aspiring Web & UI/UX Designer • Visual Storyteller*
 
-| Focus | Details |
+I bridge **clean code** and **thoughtful visual design** to build digital experiences that feel effortless to use. Whether I am wireframing an interface in Figma, structuring a database, or editing a video frame by frame, I focus on clarity, usability, and human-centered storytelling.
+
+#### 📌 Quick Snapshot
+| Category | Key Details |
 | :--- | :--- |
-| 🎓 **Education** | BS in Information Technology — **[New Era University](https://newera.edu.ph/main/)** *(2024 – Present)* |
-| 💻 **Core Interests** | Web Development, UI/UX Design, and Cloud Foundations |
-| 💡 **Strengths** | Creative problem-solving, detail-oriented design, fast adaptability, and empathetic teamwork |
+| 🎓 **Education** | Bachelor of Science in Information Technology — **[New Era University](https://newera.edu.ph/main/)** *(2024 – Present)* |
+| 💻 **Primary Focus** | Web Development, UI/UX Prototyping, and Cloud Foundations |
+| 🎨 **Creative Background** | Graphic Design, Film/Video Editing, and Visual Storytelling |
+| 🤝 **Work Style** | Detail-oriented, adaptable, collaborative, and user-first |
+
+#### ✨ What You’ll Find in This Portfolio
+- **UI/UX & Web Design:** Interactive wireframes and user-focused prototypes built with clear visual hierarchy.
+- **Technical Foundations:** Hands-on skills in front-end web structure, Python programming, and relational databases.
+- **Verified Credentials:** Industry-recognized certifications in Cloud Foundations, AI, and Databases.
 
 ---
 
